@@ -1,0 +1,2 @@
+# Verification evidence
+These are captured from a Linux environment with g++ and CMake, **not** the Windows Qt GUI. All three CTest targets passed. Benchmark timings depend on machine, build flags and load and should not be compared as universal performance claims. `estimated_aux_bytes=-1` means no estimate available, not zero memory. Windows Qt 6.12 MinGW GUI compilation and launch of **this revised version** remains unverified.

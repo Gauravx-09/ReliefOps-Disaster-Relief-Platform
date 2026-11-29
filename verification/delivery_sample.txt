@@ -1,0 +1,48 @@
+VEHICLE DELIVERY COMPARISON: Normal operations
+Fleet: Truck A(8 units x 3 trips) Truck B(6 units x 3 trips) Van C(4 units x 4 trips)
+Strategy         Delivered    Unmet    Min coverage    Round-trip distance
+Priority                24       12             0.0%                68
+Coverage-first          24       12            60.0%               148
+
+Priority trip manifest:
+Truck A -> North Shelter : 8 units, round-trip distance 8
+Truck A -> North Shelter : 2 units, round-trip distance 8
+Truck A -> Central Clinic : 6 units, round-trip distance 24
+Truck B -> River Camp : 6 units, round-trip distance 14
+Truck B -> River Camp : 2 units, round-trip distance 14
+
+MODEL LIMITS: One depot (node 0); shelter i at node i+1; round trips; one shelter per trip; vehicle trip limits; nonnegative road costs. Travel cost is distance, not fuel or a hard budget. Road throughput capacities and time windows are not modeled.
+
+VEHICLE DELIVERY COMPARISON: Capacity shock / blocked road
+Fleet: Truck A(8 units x 3 trips) Truck B(6 units x 3 trips) Van C(4 units x 4 trips)
+Strategy         Delivered    Unmet    Min coverage    Round-trip distance
+Priority                15       21             0.0%                44
+Coverage-first          15       21            30.0%               100
+
+Priority trip manifest:
+Truck A -> North Shelter : 8 units, round-trip distance 8
+Truck A -> North Shelter : 2 units, round-trip distance 8
+Truck A -> Central Clinic : 5 units, round-trip distance 28
+
+MODEL LIMITS: One depot (node 0); shelter i at node i+1; round trips; one shelter per trip; vehicle trip limits; nonnegative road costs. Travel cost is distance, not fuel or a hard budget. Road throughput capacities and time windows are not modeled.
+
+VEHICLE DELIVERY COMPARISON: Large data stress
+Fleet: Truck A(8 units x 3 trips) Truck B(6 units x 3 trips) Van C(4 units x 4 trips)
+Strategy         Delivered    Unmet    Min coverage    Round-trip distance
+Priority                51     1583             0.0%               330
+Coverage-first          42     1592             0.0%               400
+
+Priority trip manifest:
+Truck A -> Shelter 5 : 8 units, round-trip distance 30
+Truck A -> Shelter 5 : 8 units, round-trip distance 30
+Truck A -> Shelter 5 : 8 units, round-trip distance 30
+Truck B -> Shelter 5 : 1 units, round-trip distance 30
+Truck B -> Shelter 10 : 6 units, round-trip distance 26
+Truck B -> Shelter 10 : 6 units, round-trip distance 26
+Van C -> Shelter 10 : 2 units, round-trip distance 26
+Van C -> Shelter 15 : 4 units, round-trip distance 44
+Van C -> Shelter 15 : 4 units, round-trip distance 44
+Van C -> Shelter 15 : 4 units, round-trip distance 44
+
+MODEL LIMITS: One depot (node 0); shelter i at node i+1; round trips; one shelter per trip; vehicle trip limits; nonnegative road costs. Travel cost is distance, not fuel or a hard budget. Road throughput capacities and time windows are not modeled.
+
